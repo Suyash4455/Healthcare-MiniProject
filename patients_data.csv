@@ -1,0 +1,6 @@
+PatientID,Name,Age,HeartRate,BloodPressure,Glucose,Temperature,AdmissionDate
+1,John Doe,45,72,120/80,90,98.6,2025-08-20
+2,Jane Smith,54,88,135/90,110,99.1,2025-08-21
+3,Michael Lee,36,95,140/95,130,100.2,2025-08-22
+4,Emily Davis,29,76,110/70,85,98.4,2025-08-23
+5,Robert Brown,63,102,150/100,145,101.5,2025-08-24
